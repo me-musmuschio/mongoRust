@@ -1,0 +1,27 @@
+[package]
+name = "mongorust"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight, MongoDB-compatible server written in Rust"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+bson = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "signal", "time", "fs"] }
+base64 = "0.22"
+sha2 = "0.10"
+hmac = "0.12"
+pbkdf2 = "0.12"
+getrandom = "0.4"
+regex = "1"
+rustls-pemfile = "2"
+rustls = { version = "0.23", default-features = false, features = ["std", "tls12", "ring"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"
