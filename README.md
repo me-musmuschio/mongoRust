@@ -1,3 +1,6 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Rust](https://img.shields.io/badge/Built%20with-Rust-orange.svg)](https://www.rust-lang.org/)
+[![Build](https://img.shields.io/badge/Build-Cargo-blue.svg)](https://doc.rust-lang.org/cargo/)
 
 # MongoRust
 
